@@ -3,6 +3,7 @@
 using namespace std;
 
 int check_input(int& n) {
+
     while (!(cin >> n)) {
         cout << "Invalid input. Please enter an integer: ";
         cin.clear(); // clear error flags
@@ -32,7 +33,12 @@ int main() {
     }
 
     cout << "The minimum number is: " << min << endl;
+    cin.ignore();
 
     delete[] ptr;
-    return 0;
+
+    cout << "Press Enter to exit..." << endl;
+    cin.get(); // Reads a single character (including the newline from pressing Enter)
+
+    return 0; // Indicates successful program execution
 }
