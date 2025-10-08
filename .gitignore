@@ -1,0 +1,42 @@
+# Compiled source
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.out
+*.a
+*.lib
+
+# Build directories
+build/
+cmake-build-*/
+bin/
+out/
+obj/
+
+# CLion / JetBrains IDE
+.idea/
+*.iml
+cmake-build-debug/
+cmake-build-release/
+
+# Visual Studio files
+*.pdb
+*.idb
+*.ilk
+*.suo
+*.user
+*.ncb
+*.opendb
+*.VC.db
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup / temporary files
+*.bak
+*.tmp
+*.swp
