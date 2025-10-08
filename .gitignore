@@ -1,19 +1,24 @@
 # Compiled source
 *.o
 *.obj
-*.exe
 *.dll
 *.so
 *.out
 *.a
 *.lib
 
+# Executables (ignore all .exe EXCEPT ones in /build/)
+*.exe
+!build/*.exe
+
 # Build directories
-build/
 cmake-build-*/
 bin/
 out/
 obj/
+
+# Keep custom build folder for release files
+!build/
 
 # CLion / JetBrains IDE
 .idea/
